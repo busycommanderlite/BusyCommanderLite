@@ -25,7 +25,7 @@ Partial Class BCDialogBox
         '
         'lblTitle
         '
-        Me.lblTitle.BackColor = System.Drawing.Color.MediumSlateBlue
+        Me.lblTitle.BackColor = System.Drawing.Color.SteelBlue
         Me.lblTitle.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblTitle.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
         Me.lblTitle.ForeColor = System.Drawing.Color.White
@@ -38,7 +38,7 @@ Partial Class BCDialogBox
         '
         'lblSubheading
         '
-        Me.lblSubheading.BackColor = System.Drawing.SystemColors.Control
+        Me.lblSubheading.BackColor = System.Drawing.Color.FromArgb(245, 250, 255)
         Me.lblSubheading.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.lblSubheading.Font = New System.Drawing.Font("Segoe UI", 14.25!, System.Drawing.FontStyle.Bold)
         Me.lblSubheading.Location = New System.Drawing.Point(8, 38)
@@ -62,7 +62,7 @@ Partial Class BCDialogBox
         '
         'lblBottom
         '
-        Me.lblBottom.BackColor = System.Drawing.Color.MediumSlateBlue
+        Me.lblBottom.BackColor = System.Drawing.Color.SteelBlue
         Me.lblBottom.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.lblBottom.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
         Me.lblBottom.ForeColor = System.Drawing.Color.White

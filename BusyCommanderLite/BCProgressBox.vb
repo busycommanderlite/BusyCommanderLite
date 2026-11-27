@@ -11,6 +11,9 @@ Public Class BCProgressBox
         Try
             Me.Text = title
             lblTitle.Text = If(String.IsNullOrEmpty(title), "BusyCommander", title)
+            lblTitle.BackColor = Color.DarkOrange
+            lblBottom.BackColor = Color.DarkOrange
+            lblMessage.BackColor = Color.FromArgb(255, 248, 238)
             lblMessage.Text = message.Replace("\n", vbCrLf)
             ProgressBar1.Style = ProgressBarStyle.Marquee
             ProgressBar1.MarqueeAnimationSpeed = 30
@@ -152,7 +155,8 @@ Public Class BCProgressBox
 
     Protected Overrides Sub OnPaint(e As PaintEventArgs)
         MyBase.OnPaint(e)
-        Dim rect As New Rectangle(0, 0, Me.Width - 1, Me.Height - 1)
-        e.Graphics.DrawRectangle(Pens.Gray, rect)
+        Using p As New Pen(Color.DarkOrange, 2)
+            e.Graphics.DrawRectangle(p, 1, 1, Me.Width - 2, Me.Height - 2)
+        End Using
     End Sub
 End Class

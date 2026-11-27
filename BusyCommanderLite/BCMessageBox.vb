@@ -4,6 +4,7 @@ Imports System.Windows.Forms
 Public Class BCMessageBox
     Private isYesNo As Boolean = False
     Private result As DialogResult = DialogResult.None
+    Private currentThemeColor As Color = Color.SteelBlue
 
     Private openTime As DateTime
 
@@ -16,27 +17,37 @@ Public Class BCMessageBox
         lblTitle.Text = title
         lblMessage.Text = msg
         
-        If type = "YesNo" Then
+        Dim lowerType = If(type, "").ToLowerInvariant()
+        Dim lowerTitle = If(title, "").ToLowerInvariant()
+        Dim lowerMsg = If(msg, "").ToLowerInvariant()
+
+        If lowerType = "yesno" Then
             isYesNo = True
             lblBottom.Text = "[ Y / Enter - Yes  |  N / Esc - No ]"
-            If title.ToUpper() = "WARNING" OrElse title.ToUpper() = "CONFIRM DELETE" Then
-                lblTitle.BackColor = Color.OrangeRed
-                lblBottom.BackColor = Color.OrangeRed
+            If lowerTitle.Contains("warning") OrElse lowerTitle.Contains("confirm delete") Then
+                currentThemeColor = Color.OrangeRed
+                lblMessage.BackColor = Color.FromArgb(255, 245, 240)
             Else
-                lblTitle.BackColor = Color.SteelBlue
-                lblBottom.BackColor = Color.SteelBlue
+                currentThemeColor = Color.SteelBlue
+                lblMessage.BackColor = Color.FromArgb(245, 250, 255)
             End If
         Else
             isYesNo = False
             lblBottom.Text = "[ Enter / Esc - OK ]"
-            If type = "Error" Then
-                lblTitle.BackColor = Color.Crimson
-                lblBottom.BackColor = Color.Crimson
+            If lowerType = "error" OrElse lowerType = "sorry" OrElse lowerTitle.Contains("error") Then
+                currentThemeColor = Color.Crimson
+                lblMessage.BackColor = Color.FromArgb(255, 245, 245)
+            ElseIf lowerType = "success" OrElse lowerType = "happy" OrElse lowerMsg.Contains("success") OrElse lowerTitle.Contains("success") Then
+                currentThemeColor = Color.SeaGreen
+                lblMessage.BackColor = Color.FromArgb(245, 255, 248)
             Else
-                lblTitle.BackColor = Color.MediumSlateBlue
-                lblBottom.BackColor = Color.MediumSlateBlue
+                currentThemeColor = Color.SteelBlue
+                lblMessage.BackColor = Color.FromArgb(245, 250, 255)
             End If
         End If
+
+        lblTitle.BackColor = currentThemeColor
+        lblBottom.BackColor = currentThemeColor
 
         FocusDiagnostics.Log(String.Format("BCMessageBox ShowAlert: Showing with owner={0}", FocusDiagnostics.GetWindowInfo(If(owner IsNot Nothing, owner.Handle, IntPtr.Zero))))
         If owner IsNot Nothing Then
@@ -135,7 +146,8 @@ Public Class BCMessageBox
 
     Protected Overrides Sub OnPaint(e As PaintEventArgs)
         MyBase.OnPaint(e)
-        Dim rect As New Rectangle(0, 0, Me.Width - 1, Me.Height - 1)
-        e.Graphics.DrawRectangle(Pens.Gray, rect)
+        Using p As New Pen(currentThemeColor, 2)
+            e.Graphics.DrawRectangle(p, 1, 1, Me.Width - 2, Me.Height - 2)
+        End Using
     End Sub
 End Class

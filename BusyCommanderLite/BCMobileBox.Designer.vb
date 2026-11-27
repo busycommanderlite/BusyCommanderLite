@@ -32,10 +32,10 @@ Partial Class BCMobileBox
         '
         'lblSubtitle
         '
-        Me.lblSubtitle.BackColor = System.Drawing.SystemColors.Control
+        Me.lblSubtitle.BackColor = System.Drawing.Color.SteelBlue
         Me.lblSubtitle.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblSubtitle.Font = New System.Drawing.Font("Segoe UI", 14.0!, System.Drawing.FontStyle.Bold)
-        Me.lblSubtitle.ForeColor = System.Drawing.Color.Black
+        Me.lblSubtitle.ForeColor = System.Drawing.Color.White
         Me.lblSubtitle.Location = New System.Drawing.Point(0, 0)
         Me.lblSubtitle.Name = "lblSubtitle"
         Me.lblSubtitle.Size = New System.Drawing.Size(306, 40)
@@ -72,7 +72,7 @@ Partial Class BCMobileBox
         '
         'pnlBottom
         '
-        Me.pnlBottom.BackColor = System.Drawing.Color.MediumPurple
+        Me.pnlBottom.BackColor = System.Drawing.Color.SteelBlue
         Me.pnlBottom.Controls.Add(Me.lblHint)
         Me.pnlBottom.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.pnlBottom.Location = New System.Drawing.Point(0, 329)
@@ -82,7 +82,7 @@ Partial Class BCMobileBox
         '
         'lblHint
         '
-        Me.lblHint.BackColor = System.Drawing.Color.MediumSlateBlue
+        Me.lblHint.BackColor = System.Drawing.Color.SteelBlue
         Me.lblHint.Dock = System.Windows.Forms.DockStyle.Fill
         Me.lblHint.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
         Me.lblHint.ForeColor = System.Drawing.Color.White

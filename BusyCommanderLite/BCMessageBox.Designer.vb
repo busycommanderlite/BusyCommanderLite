@@ -24,7 +24,7 @@ Partial Class BCMessageBox
         '
         'lblTitle
         '
-        Me.lblTitle.BackColor = System.Drawing.Color.MediumSlateBlue
+        Me.lblTitle.BackColor = System.Drawing.Color.SteelBlue
         Me.lblTitle.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblTitle.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
         Me.lblTitle.ForeColor = System.Drawing.Color.White
@@ -50,7 +50,7 @@ Partial Class BCMessageBox
         '
         'lblBottom
         '
-        Me.lblBottom.BackColor = System.Drawing.Color.MediumSlateBlue
+        Me.lblBottom.BackColor = System.Drawing.Color.SteelBlue
         Me.lblBottom.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.lblBottom.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
         Me.lblBottom.ForeColor = System.Drawing.Color.White

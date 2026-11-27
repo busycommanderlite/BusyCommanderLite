@@ -804,7 +804,7 @@ Public Class MyApp
         FocusDiagnostics.LogSnapshot("ShowHappyMsg ENTRY: Title='" & Title & "' Msg='" & Msg & "'")
         Dim box As New BCMessageBox()
         Using guard As New DialogFocusGuard()
-            box.ShowAlert(Title, Msg, "Info", guard.Owner)
+            box.ShowAlert(Title, Msg, "Success", guard.Owner)
         End Using
         FocusDiagnostics.Log("ShowHappyMsg EXIT")
     End Sub

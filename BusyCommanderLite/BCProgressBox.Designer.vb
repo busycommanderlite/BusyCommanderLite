@@ -25,7 +25,7 @@ Partial Class BCProgressBox
         '
         'lblTitle
         '
-        Me.lblTitle.BackColor = System.Drawing.Color.MediumSlateBlue
+        Me.lblTitle.BackColor = System.Drawing.Color.DarkOrange
         Me.lblTitle.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblTitle.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
         Me.lblTitle.ForeColor = System.Drawing.Color.White
@@ -38,7 +38,7 @@ Partial Class BCProgressBox
         '
         'lblMessage
         '
-        Me.lblMessage.BackColor = System.Drawing.SystemColors.Control
+        Me.lblMessage.BackColor = System.Drawing.Color.FromArgb(255, 248, 238)
         Me.lblMessage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.lblMessage.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
         Me.lblMessage.Location = New System.Drawing.Point(8, 38)
@@ -61,7 +61,7 @@ Partial Class BCProgressBox
         '
         'lblBottom
         '
-        Me.lblBottom.BackColor = System.Drawing.Color.MediumSlateBlue
+        Me.lblBottom.BackColor = System.Drawing.Color.DarkOrange
         Me.lblBottom.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.lblBottom.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
         Me.lblBottom.ForeColor = System.Drawing.Color.White
@@ -77,7 +77,7 @@ Partial Class BCProgressBox
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.BackColor = System.Drawing.Color.FromArgb(254, 250, 244)
         Me.ClientSize = New System.Drawing.Size(375, 218)
         Me.ControlBox = False
         Me.Controls.Add(Me.lblBottom)
